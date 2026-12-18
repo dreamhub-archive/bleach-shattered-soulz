@@ -1,0 +1,46 @@
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Transfer Things To B.L.A.D Source"
+#define FILE_DIR "Espada Masks And Shikais"
+#define FILE_DIR "Icons"
+#define FILE_DIR "Icons/Espada Suits"
+#define FILE_DIR "Icons/Originals"
+#define FILE_DIR "Los Espadas"
+#define FILE_DIR "PNG"
+#define FILE_DIR "Sounds"
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+// BEGIN_INCLUDE
+#include "skin.dmf"
+#include "New Map2.dmm"
+#include "Codes\Admin.dm"
+#include "Codes\AFK.dm"
+#include "Codes\Attack Objects.dm"
+#include "Codes\Bar.dm"
+#include "Codes\Bleach.dm"
+#include "Codes\Guild House.dm"
+#include "Codes\Guild.dm"
+#include "Codes\Hollow.dm"
+#include "Codes\Hud.dm"
+#include "Codes\Ichigo's Stuff.dm"
+#include "Codes\King Killer.dm"
+#include "Codes\Lag Filter.dm"
+#include "Codes\Login.dm"
+#include "Codes\Mob.dm"
+#include "Codes\Obj.dm"
+#include "Codes\Procs.dm"
+#include "Codes\S_Damage2.dm"
+#include "Codes\Scoreboard.dm"
+#include "Codes\Squads.dm"
+#include "Codes\Team.dm"
+#include "Codes\Tech List.dm"
+#include "Codes\Teleport.dm"
+#include "Codes\Tourny System.dm"
+#include "Codes\Training.dm"
+#include "Codes\Turf.dm"
+#include "Codes\Var.dm"
+#include "Codes\Verbs.dm"
+// END_INCLUDE
